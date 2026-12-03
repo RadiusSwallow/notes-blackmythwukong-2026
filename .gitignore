@@ -1,0 +1,7 @@
+# 36j9-f8b92f
+target/
+*.gem
+*.tsbuildinfo
+.bundle/
+tmp/
+# page-36j9-f8b92f
